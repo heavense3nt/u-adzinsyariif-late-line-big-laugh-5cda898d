@@ -6,10 +6,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The line itself: a straight-faced excuse with the joke landing
-// in the twist — stuck behind a hearse, too polite to overtake.
-const LINE =
-  "Sorry I'm late — I was stuck behind a hearse and it felt rude to overtake.";
+// The line itself, assembled from its two beats so the joke's
+// structure stays visible: a straight-faced setup, then the
+// twist — stuck behind a hearse, too polite to overtake.
+const SETUP = "Sorry I'm late — I was stuck behind a hearse";
+const PUNCHLINE = "and it felt rude to overtake.";
+const LINE = `${SETUP} ${PUNCHLINE}`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
